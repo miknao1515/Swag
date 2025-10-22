@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>あなたのサービス名</title>
+  <meta name="description" content="ここに短い説明を書く（SEO向け）" />
+  <style>
+    body{font-family:system-ui, sans-serif; max-width:760px; margin:40px auto; padding:0 20px;}
+    header{display:flex;align-items:center;justify-content:space-between}
+    h1{margin:0 0 8px}
+    .cta{display:inline-block;padding:12px 18px;border-radius:9px;text-decoration:none;border:2px solid #000}
+    footer{margin-top:40px;color:#666;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>あなたのサービス名</h1>
+  </header>
+
+  <p>ここに魅力的な一文（誰の何の問題をどう解決するか）を書きます。</p>
+
+  <p><a class="cta" href="mailto:you@example.com?subject=問い合わせ">興味ある！問い合わせ</a></p>
+
+  <section>
+    <h2>特徴</h2>
+    <ul>
+      <li>特徴1 — 利点</li>
+      <li>特徴2 — 利点</li>
+      <li>特徴3 — 利点</li>
+    </ul>
+  </section>
+
+  <footer>
+    © <span id="year"></span> あなたの名前
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
